@@ -31,21 +31,6 @@ biome.json
 .nvmrc
 .vscode/settings.json
 .vscode/extensions.json
-.cursor/mcp.json
-.cursor/hooks.json
-.cursor/rules/project-stack.mdc
-.cursor/rules/typescript-react.mdc
-.cursor/rules/tailwind.mdc
-.cursor/rules/context-mode.mdc
-.cursor/rules/ponytail.mdc
-.cursor/rules/00-general.mdc
-.cursor/rules/01-code-quality.mdc
-.cursor/rules/02-architecture.mdc
-.cursor/rules/03-git-workflow.mdc
-.cursor/rules/04-security.mdc
-.cursor/rules/05-documentation.mdc
-.cursor/rules/06-docker.mdc
-.cursor/skills/boilerplate-conventions/SKILL.md
 .ai/README.md
 scripts/init-project.sh
 FILES
@@ -54,7 +39,6 @@ FILES
     cat <<'NEXTJS'
 tsconfig.json
 .github/workflows/ci.yml
-.cursor/rules/nextjs-app-router.mdc
 scripts/dev-start.mjs
 NEXTJS
   fi

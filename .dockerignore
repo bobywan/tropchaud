@@ -6,7 +6,6 @@ coverage
 .git
 .env*
 *.code-workspace
-.cursor
 .vscode
 README.md
 PLAN.md
