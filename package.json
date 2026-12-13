@@ -12,7 +12,6 @@
     "postinstall": "prisma generate",
     "init-project": "bash scripts/init-project.sh",
     "typecheck": "tsc --noEmit",
-    "sync": "bash scripts/sync-boilerplate.sh",
     "lint": "biome lint .",
     "format": "biome format --write .",
     "check": "biome check --write .",
@@ -20,8 +19,7 @@
     "db:migrate": "prisma migrate deploy",
     "db:migrate:dev": "prisma migrate dev",
     "db:generate": "prisma generate",
-    "db:seed": "tsx --env-file=.env prisma/seed.ts",
-    "sync:check": "bash scripts/sync-boilerplate.sh --check"
+    "db:seed": "tsx --env-file=.env prisma/seed.ts"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1075.0",

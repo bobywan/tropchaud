@@ -12,4 +12,3 @@ Application web de demandes de devis pour un artisan en climatisation : les clie
 - Lint et format : Biome seul (pas d'ESLint ni de Prettier). Vérifier avec `npm run check`, `npm run typecheck`, puis `npm run build`.
 - Server Components par défaut ; `"use client"` seulement si nécessaire. Imports internes avec l'alias `@/`.
 - Variables d'environnement : les ajouter à `.env.example` (commité), jamais de secret dans le dépôt.
-- `scripts/sync-boilerplate.sh` resynchronise la config depuis `boby-boilerplate` (`npm run sync`).
